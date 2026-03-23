@@ -1,0 +1,188 @@
+body {
+  background-color: rgb(230, 230, 230);
+  color: black;
+  font-family: "Noto Serif", serif;
+  font-size: 15px;
+  line-height: 1.6;
+  letter-spacing: 1px;
+  margin: 0;
+  text-align: center;
+}
+
+.container {
+  width: 900px;
+  margin: 40px auto;
+}
+
+.place {
+  width: 100%;
+}
+
+h1 {
+  color: red;
+  font-family: "Inter", sans-serif;
+  font-weight: bolder;
+  font-size: 50px;
+  line-height: 1.6;
+  letter-spacing: 3px;
+  text-align: center;
+}
+
+h2 {
+  font-family: "Inter", sans-serif;
+  color: green;
+  font-weight: bold;
+  font-size: 30px;
+  margin: 40px 0 20px 0;
+  text-align: center;
+}
+
+p {
+  text-align: center;
+}
+
+a {
+  color: red;
+  font-weight: bold;
+  font-size: 40px;
+  text-decoration: none;
+}
+
+a:hover {
+  color: yellow;
+}
+
+.intro {
+  background: white;
+  padding: 60px;
+  box-shadow: 0px 10px 30px rgba(0, 128, 0, 0.4);
+  border-radius: 10px;
+  margin-bottom: 40px;
+}
+
+.section,
+.social-section {
+  background: white;
+  padding: 40px;
+  margin-bottom: 40px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.social-section {
+  text-align: center;
+}
+
+.social-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 75px;
+}
+
+.sociale {
+  display: inline-block;
+}
+
+.img-circle {
+  border-radius: 50%;
+  width: 400px;
+  height: 400px;
+  margin: 20px auto;
+  display: block;
+  object-fit: cover;
+  border: 5px solid lightgrey;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .container {
+    width: 90%;
+  }
+
+  .img-circle {
+    width: 300px;
+    height: 300px;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 760px) {
+  .container {
+    width: 90%;
+  }
+
+  .intro,
+  .section,
+  .social-section {
+    padding: 30px;
+  }
+
+  .img-circle {
+    width: 250px;
+    height: 250px;
+  }
+
+  h1 {
+    font-size: 34px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  a {
+    font-size: 34px;
+  }
+
+  .social-list {
+    gap: 50px;
+  }
+}
+
+@media (max-width: 500px) {
+  .container {
+    width: 95%;
+  }
+
+  .intro,
+  .section,
+  .social-section {
+    padding: 20px;
+  }
+
+  .img-circle {
+    width: 180px;
+    height: 180px;
+  }
+
+  h1 {
+    font-size: 26px;
+    letter-spacing: 1px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  body {
+    font-size: 14px;
+  }
+
+  a {
+    font-size: 30px;
+  }
+
+  .social-list {
+    gap: 35px;
+  }
+}
